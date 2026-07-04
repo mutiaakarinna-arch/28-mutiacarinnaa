@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: soal1c-web-1
+    ports:
+      - "8202:80"
+    environment:
+      - RUNTIME_ENV=production
+    restart: always
